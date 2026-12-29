@@ -29,7 +29,7 @@ Copy-Item .env.example .env
 ```
 
 Edit `.env` and set `GROQ_API_KEY` to your key. The model can be changed with
-`GROQ_MODEL`; the default is `llama-3.3-70b-versatile`. Keep `.env` private; it is
+`GROQ_MODEL`; the default is `openai/gpt-oss-120b`. Keep `.env` private; it is
 excluded from Git.
 
 ## Run
